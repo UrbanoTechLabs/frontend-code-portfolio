@@ -1,0 +1,9 @@
+{
+  "name": "urbanotech-frontend-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone public frontend demonstrations using fictional data",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/*.test.js", "start": "node server.js" }
+}
