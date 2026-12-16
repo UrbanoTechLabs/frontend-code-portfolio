@@ -3,8 +3,8 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve, extname, sep } from 'node:path';
 const root = fileURLToPath(new URL('.', import.meta.url));
-const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.md': 'text/plain', '.json': 'application/json' };
-const allowed = new Set(['index.html', 'styles.css', 'app.js', 'README.md', 'package.json', 'server.js', 'lib/checklist.js', 'lib/validation.js', 'lib/queue.js', 'tests/models.test.js']);
+const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.md': 'text/plain', '.json': 'application/json', '.png': 'image/png' };
+const allowed = new Set(['index.html', 'styles.css', 'app.js', 'README.md', 'package.json', 'server.js', 'lib/checklist.js', 'lib/validation.js', 'lib/queue.js', 'tests/models.test.js', 'assets/urbanotech-labs-banner.png', 'assets/urbanotech-labs-mark.png']);
 createServer(async (request, response) => {
   try {
     const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);

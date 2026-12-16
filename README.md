@@ -1,5 +1,7 @@
 # UrbanoTech Labs · Frontend code portfolio
 
+![UrbanoTech Labs — Websites, web apps and practical software](assets/urbanotech-labs-banner.png)
+
 Small, runnable examples of the interface work I offer: responsive pages, useful forms, and predictable save/retry behavior.
 
 I’m Daniel Urbano, founder of UrbanoTech Labs and creator of [DaySteer](https://daysteer.app). My background includes more than ten years supervising landscaping crews. That experience shapes the way I approach software: clear controls, fewer repeated steps, and useful feedback when something goes wrong.
