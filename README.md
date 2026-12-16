@@ -14,6 +14,7 @@ These examples were **written separately for this public portfolio**. They demon
 | Service checklist | Mixed selection, explicit Check all / Uncheck all, atomic save, repeated-tap lock, manual retry |
 | Enquiry form | Required fields, field-level errors, focus on the first error, text-safe output |
 | Sequential save queue | One item at a time, partial success, retry that skips confirmed saves |
+| Assignment conflict model | People and equipment overlap checks, edit handling, adjacent visits and overnight work |
 
 **Run:** use Node 20 or newer. No package install is needed.
 
@@ -32,6 +33,16 @@ Open `http://127.0.0.1:4173`. Stop with Ctrl+C. The server binds to the local co
 - [Form validation](lib/validation.js)
 - [Retry queue](lib/queue.js)
 - [Behavior tests](tests/models.test.js)
+
+## Engineering notes
+
+- [Case studies and design tradeoffs](docs/CASE_STUDIES.md)
+- [Assignment conflict example](lib/assignment-conflicts.js) and [its tests](tests/assignment-conflicts.test.js)
+- [Contribution and review process](CONTRIBUTING.md)
+- [Security and privacy boundaries](SECURITY.md)
+- [Automated behavior checks](https://github.com/UrbanoTechLabs/frontend-code-portfolio/actions/workflows/tests.yml) run on standard Linux and Windows runners. See the latest run for actual status.
+
+The conflict model is a source-level example, not an additional interactive screen. Existing browser examples still run without a backend or account.
 
 ## Boundaries
 
