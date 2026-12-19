@@ -1,5 +1,7 @@
 # Engineering examples behind the portfolio
 
+For the real customer delivery story and current commercial milestone, see [DaySteer: paid customer implementation](DAYSTEER_IMPLEMENTATION.md). The examples below explain individual coding decisions rather than customer adoption or business results.
+
 These are first-person descriptions of my own DaySteer product work. The public implementations are small, independent teaching examples written for this repository. They do not contain the production application or customer records.
 
 ## Clear form errors

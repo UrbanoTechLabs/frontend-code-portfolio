@@ -2,13 +2,30 @@
 
 ![UrbanoTech Labs — Websites, web apps and practical software](assets/urbanotech-labs-banner.png)
 
-Small, runnable examples of the interface work I offer: responsive pages, useful forms, and predictable save/retry behavior.
+Original code examples and a customer implementation case study from my work building websites and web applications.
 
-I’m Daniel Urbano, founder of UrbanoTech Labs and creator of [DaySteer](https://daysteer.app). My background includes more than ten years supervising landscaping crews. That experience shapes the way I approach software: clear controls, fewer repeated steps, and useful feedback when something goes wrong.
+I’m Daniel Urbano, founder of UrbanoTech Labs and creator of [DaySteer](https://daysteer.app). DaySteer is a live scheduling product with a paid customer implementation. I work with JavaScript, HTML/CSS, Firebase and GitHub, supported by a B.S. in Computer Network Security and more than ten years supervising field crews.
+
+**[Explore the live portfolio](https://urbanotechlabs.github.io/frontend-code-portfolio/)** · **[Read the customer implementation](docs/DAYSTEER_IMPLEMENTATION.md)** · **[Send a project brief](https://contra.com/daniel_urbano_mdei6gve/work)**
+
+## Start here
+
+| If you want to… | Open |
+| --- | --- |
+| See the product I created | [DaySteer website and fictional demo](https://daysteer.app/) |
+| Review real customer delivery | [Anonymized implementation case study](docs/DAYSTEER_IMPLEMENTATION.md) |
+| Try the public interface examples | [Interactive portfolio](https://urbanotechlabs.github.io/frontend-code-portfolio/#examples) |
+| Inspect the code and decisions | [Example index](#what-is-here), [engineering notes](docs/CASE_STUDIES.md) and [tests](tests/) |
+
+## DaySteer: paid customer implementation
+
+I adapted DaySteer for a field-service business that assigns individual operators and rotating helpers to changing job sites. The work covered requirements, job-planning changes, employee visibility, validation, testing and onboarding. The first annual subscription payment was confirmed in December 2026.
+
+Payment and implementation are verified milestones. Full-team adoption, time savings and business impact have not been independently measured. The [case study](docs/DAYSTEER_IMPLEMENTATION.md) separates those outcomes and explains the testing boundaries.
 
 ## What is here
 
-These examples were **written separately for this public portfolio**. They demonstrate patterns used in my product work; they are not an export of DaySteer’s production source. All job names and records here are fictional. There is no account connection, upload service, analytics, or backend.
+These examples were **written separately for this public portfolio**. They demonstrate patterns used in my product work; they are not an export of DaySteer’s production source. All job names and records in the interactive examples are fictional. This demonstration has no account connection, upload service, analytics or backend; DaySteer is a separate live product.
 
 | Example | What to inspect |
 | --- | --- |
@@ -38,7 +55,9 @@ Open `http://127.0.0.1:4173`. Stop with Ctrl+C. The server binds to the local co
 
 ## Engineering notes
 
-- [Case studies and design tradeoffs](docs/CASE_STUDIES.md)
+- [Customer implementation case study](docs/DAYSTEER_IMPLEMENTATION.md)
+- [Code examples and design tradeoffs](docs/CASE_STUDIES.md)
+- [Repository guide](docs/REPOSITORY_GUIDE.md)
 - [Assignment conflict example](lib/assignment-conflicts.js) and [its tests](tests/assignment-conflicts.test.js)
 - [Contribution and review process](CONTRIBUTING.md)
 - [Security and privacy boundaries](SECURITY.md)
