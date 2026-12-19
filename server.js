@@ -12,7 +12,7 @@ const allowed = new Set([
   'tests/models.test.js', 'tests/assignment-conflicts.test.js',
   'docs/CASE_STUDIES.md', 'docs/DAYSTEER_IMPLEMENTATION.md', 'docs/REPOSITORY_GUIDE.md',
   'assets/urbanotech-labs-banner.png', 'assets/urbanotech-labs-mark.png',
-  'assets/urbanotech-labs-horizontal.png', 'assets/github-social-preview.png',
+  'assets/urbanotech-labs-horizontal.png', 'assets/urbanotech-labs-horizontal-white.png', 'assets/github-social-preview.png',
   ...['daysteer-logo.png', 'employee-job.jpg', 'manager-schedule.jpg', 'urbanotech-labs.png',
     'facebook.png', 'instagram.png', 'linkedin.png', 'tiktok.png', 'youtube.png']
     .map(name => `assets/daysteer-email/${name}`)
